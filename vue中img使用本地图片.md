@@ -15,3 +15,14 @@ data(){
   <img :src="avatar+'?imageView2/1/w/80/h/80'" class="user-avatar">
 ```
 参考 https://blog.csdn.net/qq_40557812/article/details/84775111
+
+##方法二
+直接在data() 里使用require方法
+```
+data(){
+    return {
+      avatar:userAvatar
+      avatar1:require('@/assets/avatar/user1.png')
+    }
+  },
+```
