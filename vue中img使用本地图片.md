@@ -1,0 +1,17 @@
+1、引入图片
+```
+import userAvatar from '@/assets/avatar/user1.png'
+```
+2、data 返回
+``` 
+data(){
+    return {
+      avatar:userAvatar
+    }
+  },
+```
+3、使用
+```
+  <img :src="avatar+'?imageView2/1/w/80/h/80'" class="user-avatar">
+```
+参考 https://blog.csdn.net/qq_40557812/article/details/84775111
