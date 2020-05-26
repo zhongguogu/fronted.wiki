@@ -25,4 +25,12 @@ data(){
       avatar1:require('@/assets/avatar/user1.png')
     }
   },
+
+        DeviceVO byDeviceId = deviceService.findByDeviceId(project.getDeviceId());
+        String uuid = byDeviceId.getUuid();
+        String projectName = project.getProjectName();
+        String auditFilePath = MessageFormat.format(AUDIT_HTML, uuid, projectName);
+        logger.info("get audit file from path {}. for project id {}",auditFilePath,projectId);
+        File indexHtml = new File(auditFilePath);
+        if (indexHtml.exists()) {
 ```
